@@ -29,8 +29,5 @@ Mermer tezgâh, merdiven ve denizlik montajı yapan bir işletmenin işlerini, m
 
 Adet boş bırakılırsa 1 kabul edilir. Dosya boş şablondur, işletme veya müşteri verisi içermez.
 
-## Yapay zekâ destekli geliştirme
-- **İş problemi:** Üç farklı montaj türünün maliyetini ve kârlılığını tek dosyada izlemek.
-- **Araç:** Tablo, yapay zekâ aracı **Claude** ile çalışılarak geliştirildi; son kontrol ve bu açıklama **Claude Code** ile yapıldı.
-- **Doğrulama:** Her montaj türü için örnek kayıt girildi, sayfa ve özet sonuçları elle hesaplanan değerlerle karşılaştırıldı.
-- **Bağlam:** Yönetim Bilişim Sistemleri eğitimi kapsamında hazırlanan portföy çalışması.
+## Proje hakkında
+Yönetim Bilişim Sistemleri eğitimi kapsamında hazırlanan portföy çalışması.
